@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.25](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.24...comfyui-touch-numeric-v0.1.25) (2026-12-05)
+
+
+### Miscellaneous
+
+* **deps:** lock file maintenance ([#92](https://github.com/laurigates/comfyui-touch-numeric/issues/92)) ([5055cc8](https://github.com/laurigates/comfyui-touch-numeric/commit/5055cc859373070b6a92442180c8aa2b89885844))
+
 ## [0.1.24](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.23...comfyui-touch-numeric-v0.1.24) (2026-11-30)
 
 
