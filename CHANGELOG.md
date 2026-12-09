@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.26](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.25...comfyui-touch-numeric-v0.1.26) (2026-12-09)
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#96](https://github.com/laurigates/comfyui-touch-numeric/issues/96)) ([1c0427c](https://github.com/laurigates/comfyui-touch-numeric/commit/1c0427cb307ea08060001a5a9edebd38f84f2345))
+
 ## [0.1.25](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.24...comfyui-touch-numeric-v0.1.25) (2026-12-05)
 
 
