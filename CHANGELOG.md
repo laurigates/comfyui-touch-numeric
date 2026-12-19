@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.27](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.26...comfyui-touch-numeric-v0.1.27) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.65.2 ([#95](https://github.com/laurigates/comfyui-touch-numeric/issues/95)) ([729b5a9](https://github.com/laurigates/comfyui-touch-numeric/commit/729b5a9bc243381d93dcdaf735d0df5892089b44))
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#99](https://github.com/laurigates/comfyui-touch-numeric/issues/99)) ([19a7d57](https://github.com/laurigates/comfyui-touch-numeric/commit/19a7d57c443967ba0dc8f4df180e343f7133700a))
+* **deps:** update dependency filelock to v4.3.0 [security] ([#94](https://github.com/laurigates/comfyui-touch-numeric/issues/94)) ([23f0cf8](https://github.com/laurigates/comfyui-touch-numeric/commit/23f0cf843d7788880aa52a343a80f6dbc02018df))
+
 ## [0.1.26](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.25...comfyui-touch-numeric-v0.1.26) (2026-12-09)
 
 
