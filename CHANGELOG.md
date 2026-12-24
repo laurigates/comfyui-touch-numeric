@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.29](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.28...comfyui-touch-numeric-v0.1.29) (2026-12-24)
+
+
+### Documentation
+
+* **claude-md:** list every workflow in the file layout table ([712ddfe](https://github.com/laurigates/comfyui-touch-numeric/commit/712ddfe65436a82e434b5062c8d4db0298a37f70)), refs [#88](https://github.com/laurigates/comfyui-touch-numeric/issues/88)
+
+
+### Miscellaneous
+
+* **deps:** update all non-major dependencies ([#81](https://github.com/laurigates/comfyui-touch-numeric/issues/81)) ([d8d4c92](https://github.com/laurigates/comfyui-touch-numeric/commit/d8d4c92cd9859ee81ec301f52fc16a0f8333f0e5))
+* **renovate:** keep runtime dependencies on a lower bound ([09466d8](https://github.com/laurigates/comfyui-touch-numeric/commit/09466d86b4fecee79b7a038fa34f11fceedf2ab4))
+
 ## [0.1.28](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.27...comfyui-touch-numeric-v0.1.28) (2026-12-23)
 
 
