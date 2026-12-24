@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.28](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.27...comfyui-touch-numeric-v0.1.28) (2026-12-23)
+
+
+### Miscellaneous
+
+* **deps:** update dependency filelock to v4.3.0 [security] ([#102](https://github.com/laurigates/comfyui-touch-numeric/issues/102)) ([e2d1e70](https://github.com/laurigates/comfyui-touch-numeric/commit/e2d1e701c2318acc2355ec39722d5e13d2365034))
+
 ## [0.1.27](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.26...comfyui-touch-numeric-v0.1.27) (2026-12-18)
 
 
