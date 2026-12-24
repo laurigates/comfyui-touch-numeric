@@ -6,6 +6,12 @@
   },
   "packageRules": [
     {
+      "description": "Runtime dependencies belong to the ComfyUI host: keep the lower bound, never pin. An exact pin makes installers downgrade the host's frontend.",
+      "matchManagers": ["pep621"],
+      "matchDepTypes": ["project.dependencies"],
+      "rangeStrategy": "replace"
+    },
+    {
       "description": "Keep the frontend types tracking upstream ComfyUI: bump the ^range itself (not only the lockfile) so the floor moves with each release. comfy-compat.yml typechecks against the exact version each ComfyUI ref pins.",
       "matchPackageNames": ["@comfyorg/comfyui-frontend-types"],
       "rangeStrategy": "bump"
