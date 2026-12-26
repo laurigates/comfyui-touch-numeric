@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.30](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.29...comfyui-touch-numeric-v0.1.30) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.66.0 ([#103](https://github.com/laurigates/comfyui-touch-numeric/issues/103)) ([83a12a7](https://github.com/laurigates/comfyui-touch-numeric/commit/83a12a7c27ae518f307662c050bf530d67e5e622))
+
 ## [0.1.29](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.28...comfyui-touch-numeric-v0.1.29) (2026-12-24)
 
 
