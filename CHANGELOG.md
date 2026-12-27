@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.31](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.30...comfyui-touch-numeric-v0.1.31) (2026-12-26)
+
+
+### Miscellaneous
+
+* adopt the shared tooling standard ([#109](https://github.com/laurigates/comfyui-touch-numeric/issues/109)) ([da53e34](https://github.com/laurigates/comfyui-touch-numeric/commit/da53e34f6f05f7661e9b6797fb1933c08f844b9b))
+
 ## [0.1.30](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.29...comfyui-touch-numeric-v0.1.30) (2026-12-25)
 
 
