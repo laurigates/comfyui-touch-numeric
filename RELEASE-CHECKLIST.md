@@ -9,6 +9,8 @@
       gitops pushes `REGISTRY_ACCESS_TOKEN`, `RELEASE_PLEASE_CLIENT_ID` (var),
       and `RELEASE_PLEASE_PRIVATE_KEY` (secret) automatically — no manual secret
       creation. The `/comfy-node` orchestrator does this wiring for you.
+- [ ] `comfy-compat.yml` also reads the variable `RELEASE_PLEASE_APP_ID`: check that
+      it is set, with `gh variable list -R laurigates/comfyui-touch-numeric`.
 - [ ] Verify the secrets landed: `gh secret list -R laurigates/<name>`.
 
 ## Finishing pass (before the first release)
