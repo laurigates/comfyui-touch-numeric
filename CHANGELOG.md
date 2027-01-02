@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.32](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.31...comfyui-touch-numeric-v0.1.32) (2027-01-02)
+
+
+### Miscellaneous
+
+* **deps:** pin dependencies ([#75](https://github.com/laurigates/comfyui-touch-numeric/issues/75)) ([132087e](https://github.com/laurigates/comfyui-touch-numeric/commit/132087e7643e03aafe6bf9aa713ae9196857a2a8))
+
 ## [0.1.31](https://github.com/laurigates/comfyui-touch-numeric/compare/comfyui-touch-numeric-v0.1.30...comfyui-touch-numeric-v0.1.31) (2026-12-26)
 
 
