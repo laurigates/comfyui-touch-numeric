@@ -11,11 +11,11 @@
       creation. The `/comfy-node` orchestrator does this wiring for you.
 - [ ] `comfy-compat.yml` also reads the variable `RELEASE_PLEASE_APP_ID`: check that
       it is set, with `gh variable list -R laurigates/comfyui-touch-numeric`.
-- [ ] Verify the secrets landed: `gh secret list -R laurigates/<name>`.
+- [ ] Verify the secrets landed: `gh secret list -R <owner>/<name>`.
 
 ## Finishing pass (before the first release)
 
-The scaffold emits the SVG artwork and wires `[tool.comfy]` `Icon`/`Banner` at
+The template ships the SVG artwork and wires `[tool.comfy]` `Icon`/`Banner` at
 the PNGs the registry serves — but it cannot rasterize them. Until it does, the
 registry listing resolves those URLs to a 404.
 
@@ -30,10 +30,10 @@ registry listing resolves those URLs to a 404.
 
 The first two are enforced — `tests/test_publish_hygiene.py` fails CI while the
 PNGs are missing or the placeholder marker survives. The last two are advisory.
-This list is not the source of truth; ask the generator instead:
+This list is not the source of truth; run the audit instead:
 
 ```
-python3 <claude-plugins>/plugins/comfyui-plugin/skills/comfyui-node-scaffold/scaffold.py --verify .
+python3 <claude-plugins>/plugins/comfyui-plugin/skills/comfyui-node-scaffold/scripts/verify-pack.py .
 ```
 
 ## Per release
